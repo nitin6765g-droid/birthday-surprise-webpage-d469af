@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#2b0916" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:title" content="Aanya, tumhare liye kuch hai" />
+  <meta property="og:description" content="Kholne ke liye passcode chahiye." />
+  <title>Aanya ka Birthday Passport</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="preload" href="/fonts/yatra-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body data-stage="cover">
+  <header class="bar" id="bar" hidden>
+    <nav class="pages" id="pages" aria-label="Passport ke pages"></nav>
+    <button class="music" id="music" type="button" aria-pressed="false" aria-label="Music chalao">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="16.5" cy="16" r="2.5" /></svg>
+    </button>
+  </header>
+
+  <main>
+    <!-- 1. Passcode -->
+    <section class="stage cover" id="cover">
+      <div class="book" id="book">
+        <form class="book-front" id="lock">
+          <p class="foil small">Birthday Passport</p>
+          <div class="emblem" data-rosette="gold">
+            <svg class="emblem-cake" viewBox="0 0 80 80" aria-hidden="true">
+              <path d="M40 10c5 6 6 9 6 12a6 6 0 0 1-12 0c0-3 1-6 6-12z" />
+              <path d="M37 30h6v12h-6zM20 42h40v12H20zM14 56h52v14H14z" />
+            </svg>
+          </div>
+          <h1 class="foil">Aanya</h1>
+          <label class="pin-label" for="pin">Apna 4-digit passcode daalo aur surprise unlock karo</label>
+          <div class="pin">
+            <input id="pin" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-describedby="pin-error" />
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <p class="pin-error" id="pin-error" role="alert"></p>
+          <button class="btn gold" type="submit">Passport kholo</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 2. Countdown -->
+    <section class="stage countdown" id="countdown" hidden>
+      <h2 tabindex="-1" id="count-title">Bas thoda sa intezaar</h2>
+      <div class="dial" data-rosette="gold">
+        <div class="dial-big" id="count-big" hidden></div>
+        <dl class="dial-clock" id="count-clock">
+          <div><dd id="cd-d">00</dd><dt>din</dt></div>
+          <div><dd id="cd-h">00</dd><dt>ghante</dt></div>
+          <div><dd id="cd-m">00</dd><dt>minute</dt></div>
+          <div><dd id="cd-s">00</dd><dt>second</dt></div>
+        </dl>
+      </div>
+      <p class="lead" id="count-note"></p>
+    </section>
+
+    <!-- 3. Candles -->
+    <section class="stage candles" id="candles" hidden>
+      <h2 tabindex="-1" id="candle-title">Aankhein band karo, wish maango</h2>
+      <p class="lead" id="candle-note" aria-live="polite">Phir phoonk maarke candles bujhao. Candle ko tap karke bhi bujha sakti ho.</p>
+      <div class="cake">
+        <div class="wicks" id="wicks"></div>
+        <svg viewBox="0 0 320 210" aria-hidden="true">
+          <ellipse cx="160" cy="194" rx="152" ry="13" fill="#f7d9cf" />
+          <ellipse cx="160" cy="190" rx="152" ry="12" fill="#fff4ee" />
+          <path d="M34 104h252v78q0 8-8 8H42q-8 0-8-8z" fill="#d8446d" />
+          <path d="M34 104H286V120c0 26 -31.5 26 -31.5 0c0 14 -31.5 14 -31.5 0c0 32 -31.5 32 -31.5 0c0 18 -31.5 18 -31.5 0c0 28 -31.5 28 -31.5 0c0 12 -31.5 12 -31.5 0c0 30 -31.5 30 -31.5 0c0 20 -31.5 20 -31.5 0Z" fill="#ffe7df" />
+          <path d="M70 34h180v70H70z" fill="#f28aa5" />
+          <path d="M70 34H250V46c0 18 -30.0 18 -30.0 0c0 30 -30.0 30 -30.0 0c0 14 -30.0 14 -30.0 0c0 26 -30.0 26 -30.0 0c0 16 -30.0 16 -30.0 0c0 28 -30.0 28 -30.0 0Z" fill="#fff4ee" />
+          <g fill="#f0a830">
+            <circle cx="46" cy="176" r="7" /><circle cx="69" cy="180" r="7" /><circle cx="92" cy="176" r="7" /><circle cx="115" cy="180" r="7" /><circle cx="138" cy="176" r="7" /><circle cx="161" cy="180" r="7" /><circle cx="184" cy="176" r="7" /><circle cx="207" cy="180" r="7" /><circle cx="230" cy="176" r="7" /><circle cx="253" cy="180" r="7" /><circle cx="275" cy="176" r="7" />
+          </g>
+          <g fill="#c22f59">
+            <circle cx="82" cy="97" r="5" /><circle cx="101" cy="99" r="5" /><circle cx="120" cy="97" r="5" /><circle cx="140" cy="99" r="5" /><circle cx="160" cy="97" r="5" /><circle cx="180" cy="99" r="5" /><circle cx="200" cy="97" r="5" /><circle cx="219" cy="99" r="5" /><circle cx="238" cy="97" r="5" />
+          </g>
+        </svg>
+      </div>
+      <div class="actions" id="blow-actions">
+        <button class="btn gold" id="mic" type="button">Mic mein phoonk maaro</button>
+        <button class="btn line" id="blow" type="button">Bina mic ke bujhao</button>
+      </div>
+      <div class="actions" id="blown-actions" hidden>
+        <button class="btn gold" data-done="candles" type="button">Hamari yaadein dekho</button>
+        <button class="btn line" id="relight" type="button">Phir se jalao</button>
+      </div>
+    </section>
+
+    <!-- 4. Photos -->
+    <section class="stage photos" id="photos" hidden>
+      <h2 tabindex="-1">Our Special Memories</h2>
+      <p class="lead">Kisi bhi photo par tap karke usse badi screen par dekho.</p>
+      <div class="album" id="album"></div>
+      <div class="actions"><button class="btn rose" data-done="photos" type="button">Aage badho</button></div>
+    </section>
+
+    <!-- 5. Video -->
+    <section class="stage video" id="video" hidden>
+      <h2 tabindex="-1">Yeh maine tumhare liye banaya hai</h2>
+      <div class="screen" id="screen">
+        <video id="player" playsinline controls hidden></video>
+        <div class="screen-wait" id="screen-wait">
+          <p id="screen-text">Video aa raha hai</p>
+          <div class="meter"><i id="screen-meter"></i></div>
+          <button class="btn gold" id="screen-retry" type="button" hidden>Dobara try karo</button>
+        </div>
+      </div>
+      <div class="actions"><button class="btn gold" data-done="video" type="button">Ab game khelte hain</button></div>
+    </section>
+
+    <!-- 6. Balloons -->
+    <section class="stage balloons" id="balloons" hidden>
+      <div class="balloon-head">
+        <h2 tabindex="-1">Balloon phodo</h2>
+        <p class="lead">Har balloon mein ek wish ya ek sawaal chhupa hai.</p>
+        <p class="score" aria-live="polite"><b id="popped">0</b> / <span id="pop-total"></span></p>
+      </div>
+      <div class="arena" id="arena"></div>
+      <div class="note-wrap" id="note-wrap" hidden>
+        <div class="note" role="dialog" aria-modal="true" aria-labelledby="note-text">
+          <p class="note-kind" id="note-kind"></p>
+          <p class="note-text" id="note-text"></p>
+          <p class="note-reply" id="note-reply" aria-live="polite"></p>
+          <div class="actions" id="note-ask">
+            <button class="btn rose" id="yes" type="button">Yes!</button>
+            <button class="btn line" id="no" type="button">No</button>
+          </div>
+          <div class="actions" id="note-ok"><button class="btn rose" id="note-next" type="button">Agla balloon</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Wheel -->
+    <section class="stage wheel" id="wheel" hidden>
+      <h2 tabindex="-1">Ek coupon jeeto</h2>
+      <p class="lead">Wheel ghumao. Jo aayega, woh promise pakka.</p>
+      <div class="wheel-box">
+        <svg class="wheel-pin" viewBox="0 0 40 46" aria-hidden="true"><path d="M20 46 3 12a19 19 0 0 1 34 0z" /></svg>
+        <svg class="wheel-disc" id="disc" viewBox="-150 -150 300 300" aria-hidden="true"></svg>
+      </div>
+      <div class="coupon" id="coupon" aria-live="polite" hidden><span>Tum jeeti</span><p id="coupon-text"></p></div>
+      <div class="actions">
+        <button class="btn rose" id="spin" type="button">Wheel ghumao</button>
+        <button class="btn gold" id="wheel-next" data-done="wheel" type="button" hidden>Aakhri page kholo</button>
+      </div>
+    </section>
+
+    <!-- 8. Message -->
+    <section class="stage letter" id="letter" hidden>
+      <article class="paper">
+        <h2 tabindex="-1">Happy Birthday, Aanya!</h2>
+        <p>Dearest Aanya,</p>
+        <p>Zindagi mein bahut kam log milte hain jo ek adventure bhi lagein aur ek safe home bhi — aur tum mere liye dono ho. Tum sirf meri soulmate nahi, meri sabse sachhi best friend ho, jisse main apni har chhoti-badi baat bina soche share kar sakta hoon.</p>
+        <p>Shukriya un saari hasi, late-night calls, masti aur care ke liye jo tum mere har din mein laati ho. Aaj tumhare birthday par main bas yahi wish karta hoon ki tumhara aane wala saal khushiyon, sukoon, aur saare poore hue sapnon se bhara ho.</p>
+        <p class="sign">Always &amp; forever grateful for you ❤️</p>
+        <div class="stamps" id="stamps" aria-hidden="true"></div>
+      </article>
+      <p class="hug" id="hug-text" aria-live="polite"></p>
+      <div class="actions">
+        <button class="btn rose" id="hug" type="button">Ek birthday hug lo</button>
+        <button class="btn line" data-go="photos" type="button">Photos phir se</button>
+        <button class="btn line" data-go="video" type="button">Video phir se</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="slam" id="slam" aria-hidden="true" hidden></div>
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+  <dialog class="lightbox" id="lightbox" aria-label="Photo">
+    <button type="button" id="lightbox-close" aria-label="Band karo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" /></svg></button>
+    <img id="lightbox-img" alt="" />
+    <p id="lightbox-cap"></p>
+  </dialog>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

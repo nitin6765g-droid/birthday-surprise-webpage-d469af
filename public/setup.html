@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Surprise setup</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="setup">
+    <h1>Surprise ki taiyari</h1>
+    <p>Yeh page sirf tumhare liye hai. Yahan se video lagao, QR code lo, aur ek baar khud check kar lo.</p>
+
+    <section>
+      <h2>Video aur gaana</h2>
+      <form id="login">
+        <label class="field">Upload password<input id="password" type="password" autocomplete="current-password" required /></label>
+        <p>Wahi password jo tumne abhi project ke liye set kiya tha. Aanya ka passcode isse alag hai.</p>
+        <p class="bad" id="login-error" role="alert"></p>
+        <div class="actions"><button class="btn rose" type="submit">Andar jao</button></div>
+      </form>
+      <div id="uploads" hidden>
+        <div class="slot" data-kind="video">
+          <h3>Tumhara birthday video</h3>
+          <p class="state" aria-live="polite"></p>
+          <p class="bad" role="alert"></p>
+          <div class="meter" hidden><i></i></div>
+          <div class="actions">
+            <input type="file" id="pick-video" accept="video/*" /><label class="btn rose" for="pick-video">Video chuno</label>
+            <button class="btn line remove" type="button" hidden>Hatao</button>
+          </div>
+        </div>
+        <div class="slot" data-kind="song">
+          <h3>Background gaana (optional)</h3>
+          <p class="state" aria-live="polite"></p>
+          <p class="bad" role="alert"></p>
+          <div class="meter" hidden><i></i></div>
+          <div class="actions">
+            <input type="file" id="pick-song" accept="audio/*" /><label class="btn rose" for="pick-song">Gaana chuno</label>
+            <button class="btn line remove" type="button" hidden>Hatao</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>QR code</h2>
+      <p>Isse print karo ya bhej do. Scan karte hi Aanya ka passport khulega: <b id="qr-link"></b></p>
+      <canvas class="qr" id="qr" role="img" aria-label="Surprise page ka QR code"></canvas>
+      <div class="actions"><button class="btn rose" id="qr-save" type="button">QR download karo</button></div>
+    </section>
+
+    <section>
+      <h2>Khud check karo</h2>
+      <p>Aanya ko 26 December raat 12 baje tak asli countdown dikhega. Preview mein woh 10 second ka hota hai, taaki tum poora surprise abhi dekh sako.</p>
+      <div class="actions"><a class="btn gold" href="/?preview=1">Preview kholo</a></div>
+    </section>
+  </main>
+  <script src="/vendor/qrcode.js"></script>
+  <script type="module" src="/setup.js"></script>
+</body>
+</html>
